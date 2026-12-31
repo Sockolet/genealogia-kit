@@ -14,6 +14,47 @@ Incluye:
 
 ---
 
+## Cómo empezar
+
+### Opción A — Deja que tu agente lo instale y arranque contigo (recomendado)
+
+Abre tu agente de IA (Antigravity, Claude Code, Codex, Cursor…) en una carpeta vacía y pégale directamente este prompt:
+
+```text
+Clona el repositorio https://github.com/Sockolet/genealogia-kit.git en la carpeta `mi-genealogia`, entra en ella y ejecuta `bash scripts/setup.sh` para instalar y compilar los 4 servidores MCP (familysearch, galiciana, prensahistorica y lavoz-hemeroteca).
+
+Después lee `AGENTS.md` y la skill `.agents/skills/investigacion-genealogica/SKILL.md` (junto con sus referencias), indícame qué servidores MCP debo registrar según `mcp.example.json` si no puedes activarlos tú mismo, y comienza la Fase 0 entrevistándome para recoger los datos familiares que ya conozco y arrancar mi investigación genealógica desde cero.
+```
+
+> **Si ya tienes algunos datos anotados**, puedes añadirlos al final del mismo prompt (por ejemplo: nombres de tus padres/abuelos, municipios de origen y qué cuentas tienes disponibles: FamilySearch, La Voz de Galicia, Cl@ve) para acelerar el arranque.
+
+### Opción B — Instalación manual paso a paso
+
+1. **Instala las dependencias del sistema** (ver sección siguiente) y clona el repositorio:
+   ```bash
+   git clone https://github.com/Sockolet/genealogia-kit.git mi-genealogia
+   cd mi-genealogia
+   bash scripts/setup.sh
+   ```
+
+2. **Registra los servidores MCP en tu agente** usando `mcp.example.json` como plantilla (sustituyendo `/RUTA/ABSOLUTA/A/genealogia-kit` por tu ruta local).
+
+3. *(Opcional)* **Prueba el pipeline con el árbol ficticio de demostración:**
+   ```bash
+   python3 scripts/exportar_gedcom.py --demo --output salida/demo.ged
+   python3 scripts/generar_arbol_directo.py --ged salida/demo.ged --out-prefix salida/demo-directo
+   python3 scripts/generar_arbol_extenso.py --ged salida/demo.ged --out-prefix salida/demo-extenso
+   ```
+
+4. **Abre la carpeta en tu agente de IA** y pásale este prompt para empezar (o continuar en futuras sesiones):
+   ```text
+   Lee `AGENTS.md` y aplica la skill `.agents/skills/investigacion-genealogica/SKILL.md`.
+   Si todavía no existe `datos/arbol.json`, empieza por la Fase 0 preguntándome los datos familiares que ya conozco para inicializar mi árbol y el plan de búsqueda.
+   Si ya existe, revisa `tramites-pendientes.md` y dime cuál es el siguiente paso prioritario.
+   ```
+
+---
+
 ## Requisitos del sistema
 
 - **Node.js >= 20** y `npm`
@@ -30,31 +71,6 @@ sudo apt install python3 nodejs npm chromium graphviz poppler-utils librsvg2-bin
 # Arch Linux
 sudo pacman -S python nodejs npm chromium graphviz poppler librsvg
 ```
-
----
-
-## Instalación rápida
-
-1. **Clona el repositorio e instala los 4 servidores MCP:**
-   ```bash
-   git clone https://github.com/Sockolet/genealogia-kit.git
-   cd genealogia-kit
-   bash scripts/setup.sh
-   ```
-
-2. **Configura los servidores MCP en tu agente** usando `mcp.example.json` como plantilla (sustituyendo `/RUTA/ABSOLUTA/A/genealogia-kit` por tu ruta local).
-
-3. **Prueba el pipeline con el árbol ficticio de demostración:**
-   ```bash
-   python3 scripts/exportar_gedcom.py --demo --output salida/demo.ged
-   python3 scripts/generar_arbol_directo.py --ged salida/demo.ged --out-prefix salida/demo-directo
-   python3 scripts/generar_arbol_extenso.py --ged salida/demo.ged --out-prefix salida/demo-extenso
-   ```
-
-4. **Empieza tu propia investigación:** abre esta carpeta en tu agente de IA y pídele:
-   > *«Usa la skill de investigación genealógica para empezar mi árbol desde cero.»*
-
-   El agente te preguntará los datos que ya conoces, creará tu `datos/arbol.json` privado (ignorado por Git) y arrancará la búsqueda siguiendo el método.
 
 ---
 
