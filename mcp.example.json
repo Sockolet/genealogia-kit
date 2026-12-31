@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "familysearch": {
+      "command": "node",
+      "args": ["mcp/familysearch-mcp/build/index.js"],
+      "cwd": "/RUTA/ABSOLUTA/A/genealogia-kit"
+    },
+    "galiciana": {
+      "command": "node",
+      "args": ["mcp/galiciana-mcp/src/index.mjs"],
+      "cwd": "/RUTA/ABSOLUTA/A/genealogia-kit"
+    },
+    "prensahistorica": {
+      "command": "node",
+      "args": ["mcp/prensahistorica-mcp/src/index.mjs"],
+      "cwd": "/RUTA/ABSOLUTA/A/genealogia-kit"
+    },
+    "lavoz-hemeroteca": {
+      "command": "node",
+      "args": ["mcp/lavoz-mcp/src/index.mjs"],
+      "cwd": "/RUTA/ABSOLUTA/A/genealogia-kit"
+    }
+  }
+}

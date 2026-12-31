@@ -1,0 +1,81 @@
+{
+  "solicitante": {
+    "nombre": "LAURA",
+    "apellido1": "GARCÍA",
+    "apellido2": "LÓPEZ",
+    "nombre_completo": "LAURA GARCÍA LÓPEZ",
+    "dni": "00000000X",
+    "email": "tu-correo@ejemplo.com",
+    "fecha_nacimiento": "15/05/1990",
+    "lugar_nacimiento": "A Coruña",
+    "padre": "Carlos",
+    "madre": "Elena",
+    "domicilio": "Calle Ejemplo 10, 2.º A",
+    "municipio": "A Coruña",
+    "provincia": "A Coruña",
+    "codigo_postal": "15001",
+    "dni_pdf": "~/Documents/DNI.pdf"
+  },
+  "solicitudes": [
+    {
+      "id": "01_manuel_garcia_nac_1928",
+      "tanda": 1,
+      "tipo": "nacimiento",
+      "linea": "paterna",
+      "fecha_escrito": "1 de enero de 2026",
+      "destinatario": "Al Sr./Sra. Encargado/a del Registro Civil de Betanzos (A Coruña)",
+      "registro_provincia": "A Coruña",
+      "registro_municipio": "Betanzos",
+      "inscrito": {
+        "sexo": "1",
+        "nombre": "MANUEL",
+        "apellido1": "GARCÍA",
+        "apellido2": "RODRÍGUEZ",
+        "fecha_hecho": "04/11/1928",
+        "padre": "Andrés García Díaz",
+        "madre": "Dolores Rodríguez Expósito"
+      },
+      "parentesco": "abuelo paterno",
+      "grado_solicitante": "nieta",
+      "antiguedad_nota": "un asiento histórico de una persona fallecida en 2004",
+      "cadena": [
+        "Solicitante: Laura García López (DNI 00000000X).",
+        "Padre: Carlos García Fernández (nacido en 1960 en A Coruña).",
+        "Abuelo paterno (persona inscrita): Manuel García Rodríguez (nacido el 04/11/1928 en Betanzos, fallecido en 2004)."
+      ],
+      "finalidad": "Investigacion genealogica e historia familiar para acreditar la filiacion directa de mi abuelo paterno Manuel Garcia Rodriguez y conocer los datos de sus ascendientes. Solicito certificacion literal.",
+      "observaciones": "Nacido en Betanzos el 04/11/1928. Se desconoce tomo y pagina."
+    },
+    {
+      "id": "02_andres_garcia_def_1965",
+      "tanda": 1,
+      "tipo": "defuncion",
+      "linea": "paterna",
+      "fecha_escrito": "1 de enero de 2026",
+      "destinatario": "Al Sr./Sra. Encargado/a del Registro Civil de Betanzos (A Coruña)",
+      "registro_provincia": "A Coruña",
+      "registro_municipio": "Betanzos",
+      "inscrito": {
+        "sexo": "1",
+        "nombre": "ANDRÉS",
+        "apellido1": "GARCÍA",
+        "apellido2": "DÍAZ",
+        "fecha_hecho": "14/07/1965",
+        "fecha_nacimiento_tecnica": "01/01/1898",
+        "padre": "Desconocido",
+        "madre": "Desconocida"
+      },
+      "parentesco": "bisabuelo paterno",
+      "grado_solicitante": "bisnieta",
+      "antiguedad_nota": "un asiento histórico de una persona fallecida hace más de 60 años",
+      "cadena": [
+        "Solicitante: Laura García López (DNI 00000000X).",
+        "Padre: Carlos García Fernández (1960).",
+        "Abuelo paterno: Manuel García Rodríguez (1928-2004).",
+        "Bisabuelo paterno (persona inscrita): Andrés García Díaz (fallecido el 14/07/1965 en Betanzos)."
+      ],
+      "finalidad": "Investigacion genealogica e historia familiar para acreditar la linea ascendente directa de mi bisabuelo paterno Andres Garcia Diaz. Solicito certificacion literal de defuncion.",
+      "observaciones": "Fallecido el 14/07/1965 en Betanzos. Nota: si el nacimiento fue anterior a 1871 usar 01/01/1871 en el campo tecnico del formulario e indicar aqui la fecha real."
+    }
+  ]
+}

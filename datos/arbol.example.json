@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "title": "Árbol Genealógico — Familia García López (Ejemplo Ficticio)",
+    "submitter": "Investigador/a (ejemplo anónimo)",
+    "root_id": "p_titular",
+    "living_cutoff_years": 100
+  },
+  "people": [
+    {
+      "id": "p_titular",
+      "name": "Laura García López",
+      "ged_name": "Laura /García López/",
+      "sex": "F",
+      "living": true,
+      "birt": ["15/05/1990", "A Coruña, Galicia, España"],
+      "status": "rc",
+      "notes": ["[Documentado] Titular de ejemplo ficticio para pruebas del repositorio."]
+    },
+    {
+      "id": "p_padre",
+      "name": "Carlos García Fernández",
+      "ged_name": "Carlos /García Fernández/",
+      "sex": "M",
+      "living": true,
+      "birt": ["10/03/1960", "A Coruña, Galicia, España"],
+      "status": "rc",
+      "notes": ["[Documentado] Ejemplo ficticio — padre del titular."]
+    },
+    {
+      "id": "p_madre",
+      "name": "Elena López Martínez",
+      "ged_name": "Elena /López Martínez/",
+      "sex": "F",
+      "living": true,
+      "birt": ["22/08/1962", "Santiago de Compostela, A Coruña, Galicia, España"],
+      "status": "rc",
+      "notes": ["[Documentado] Ejemplo ficticio — madre del titular."]
+    },
+    {
+      "id": "p_abuelo_p",
+      "name": "Manuel García Rodríguez",
+      "ged_name": "Manuel /García Rodríguez/",
+      "sex": "M",
+      "birt": ["04/11/1928", "Betanzos, A Coruña, Galicia, España"],
+      "deat": ["18/02/2004", "A Coruña, Galicia, España"],
+      "occu": "Carpintero",
+      "status": "rc",
+      "notes": [
+        "[Documentado] Certificación literal de nacimiento y defunción (ejemplo ficticio). En 2.as nupcias casó con Rosa Castro.",
+        "Nota local de prueba que debe sanitizarse: evidencias/registro-civil/1928-11-04-betanzos-nacimiento.pdf"
+      ],
+      "sources": [
+        "https://www.familysearch.org/",
+        "evidencias/registro-civil/1928-11-04-betanzos-nacimiento.pdf"
+      ]
+    },
+    {
+      "id": "p_abuela_p",
+      "name": "Carmen Fernández Gómez",
+      "ged_name": "Carmen /Fernández Gómez/",
+      "sex": "F",
+      "birt": ["12/06/1931", "A Coruña, Galicia, España"],
+      "deat": ["09/09/1975", "A Coruña, Galicia, España"],
+      "status": "rc",
+      "notes": ["[Documentado] Certificación literal de defunción (ejemplo ficticio)."]
+    },
+    {
+      "id": "p_abuelo_p_esp2",
+      "name": "Rosa Castro Vila",
+      "ged_name": "Rosa /Castro Vila/",
+      "sex": "F",
+      "birt": ["1935", "Ferrol, A Coruña, Galicia, España"],
+      "deat": ["2012", "A Coruña, Galicia, España"],
+      "status": "press",
+      "notes": ["[Documentado en prensa] Segunda esposa de Manuel García Rodríguez (ejemplo de segundas nupcias ordenadas cronológicamente)."]
+    },
+    {
+      "id": "p_abuelo_m",
+      "name": "José López Pérez",
+      "ged_name": "José /López Pérez/",
+      "sex": "M",
+      "birt": ["19/01/1930", "Padrón, A Coruña, Galicia, España"],
+      "deat": ["11/10/2010", "Santiago de Compostela, A Coruña, Galicia, España"],
+      "occu": "Marinero",
+      "status": "rc",
+      "notes": ["[Documentado] Acta literal (ejemplo ficticio)."]
+    },
+    {
+      "id": "p_abuela_m",
+      "name": "María Martínez Blanco",
+      "ged_name": "María /Martínez Blanco/",
+      "sex": "F",
+      "birt": ["03/04/1933", "Noia, A Coruña, Galicia, España"],
+      "deat": ["25/12/2016", "Santiago de Compostela, A Coruña, Galicia, España"],
+      "status": "rc",
+      "notes": ["[Documentado] Acta literal (ejemplo ficticio)."]
+    },
+    {
+      "id": "p_tio_m",
+      "name": "Antonio López Martínez",
+      "ged_name": "Antonio /López Martínez/",
+      "sex": "M",
+      "birt": ["1958", "Santiago de Compostela, A Coruña, Galicia, España"],
+      "deat": ["2019", "Madrid, España"],
+      "status": "press",
+      "notes": ["[Documentado en prensa] Hermano de Elena (ejemplo de colateral)."]
+    },
+    {
+      "id": "p_bisabuelo_pp",
+      "name": "Andrés García Díaz",
+      "ged_name": "Andrés /García Díaz/",
+      "sex": "M",
+      "birt": ["ABT 1898", "Betanzos, A Coruña, Galicia, España"],
+      "deat": ["14/07/1965", "Betanzos, A Coruña, Galicia, España"],
+      "occu": "Labrador",
+      "status": "press",
+      "notes": ["[Documentado en prensa] Citado en reemplazos del BOP y esquela (ejemplo ficticio)."],
+      "sources": ["https://biblioteca.galiciana.gal/"]
+    },
+    {
+      "id": "p_bisabuela_pp",
+      "name": "Dolores Rodríguez Expósito",
+      "ged_name": "Dolores /Rodríguez Expósito/",
+      "sex": "F",
+      "birt": ["ABT 1901", "A Coruña, Galicia, España"],
+      "deat": ["BEF 1970", "Betanzos, A Coruña, Galicia, España"],
+      "status": "unknown",
+      "notes": ["[Documentado] Nacida en la inclusa; sin filiación conocida (ejemplo de nodo inclusa/desconocido)."]
+    },
+    {
+      "id": "p_bisabuelo_mm",
+      "name": "Ramón Martínez Varela",
+      "ged_name": "Ramón /Martínez Varela/",
+      "sex": "M",
+      "birt": ["ABT 1902", "Noia, A Coruña, Galicia, España"],
+      "status": "hypothesis",
+      "notes": ["[Hipótesis] Candidato localizado en padrón; pendiente de certificación literal del Registro Civil."]
+    },
+    {
+      "id": "p_bisabuela_mm",
+      "name": "Josefa Blanco Seoane",
+      "ged_name": "Josefa /Blanco Seoane/",
+      "sex": "F",
+      "birt": ["ABT 1904", "Noia, A Coruña, Galicia, España"],
+      "status": "hypothesis",
+      "notes": ["[Hipótesis] Pendiente de acta literal o partida parroquial."]
+    }
+  ],
+  "families": [
+    {
+      "husb": "p_padre",
+      "wife": "p_madre",
+      "chil": ["p_titular"],
+      "marr": ["12/07/1986", "A Coruña, Galicia, España"]
+    },
+    {
+      "husb": "p_abuelo_p",
+      "wife": "p_abuela_p",
+      "chil": ["p_padre"],
+      "marr": ["14/05/1955", "A Coruña, Galicia, España"]
+    },
+    {
+      "husb": "p_abuelo_p",
+      "wife": "p_abuelo_p_esp2",
+      "chil": [],
+      "marr": ["1978", "A Coruña, Galicia, España"]
+    },
+    {
+      "husb": "p_abuelo_m",
+      "wife": "p_abuela_m",
+      "chil": ["p_tio_m", "p_madre"],
+      "marr": ["20/09/1956", "Santiago de Compostela, A Coruña, Galicia, España"]
+    },
+    {
+      "husb": "p_bisabuelo_pp",
+      "wife": "p_bisabuela_pp",
+      "chil": ["p_abuelo_p"],
+      "marr": ["ABT 1924", "Betanzos, A Coruña, Galicia, España"]
+    },
+    {
+      "husb": "p_bisabuelo_mm",
+      "wife": "p_bisabuela_mm",
+      "chil": ["p_abuela_m"],
+      "marr": ["ABT 1929", "Noia, A Coruña, Galicia, España"]
+    }
+  ]
+}

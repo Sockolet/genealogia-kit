@@ -1,0 +1,31 @@
+# === Privacidad: datos personales del investigador (NO subir a Git) ===
+/datos/arbol.json
+/solicitudes-rc.json
+/tramites-pendientes.md
+/investigacion-*.md
+/busqueda-*.md
+/hallazgo-*.md
+*DNI*.pdf
+*dni*.pdf
+
+# Evidencias descargadas y solicitudes generadas
+evidencias/*/*
+!evidencias/*/.gitkeep
+solicitudes-rc/*
+!solicitudes-rc/.gitkeep
+salida/*
+!salida/.gitkeep
+
+# Archivos GEDCOM generados
+*.ged
+
+# Dependencias y artefactos de compilación
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+mcp/familysearch-mcp/build/
+
+# Cookies / perfiles temporales si se crearan en el proyecto
+*.cookies
+.env

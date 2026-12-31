@@ -1,0 +1,15 @@
+{
+  "name": "galiciana-mcp",
+  "version": "1.0.0",
+  "description": "MCP server and CLI for searching OCR and downloading original historical pages from Galiciana (Biblioteca Dixital de Galicia, biblioteca.galiciana.gal)",
+  "type": "module",
+  "main": "src/index.mjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.7.0",
+    "zod": "^3.24.2"
+  }
+}
